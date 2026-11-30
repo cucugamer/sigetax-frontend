@@ -4,6 +4,7 @@ import Dashboard from './Dashboard';
 import Taxista from './Taxista';
 import RastreoPublico from './RastreoPublico';
 import Admin from './Admin';
+import Register from './Register';
 function App() {
   return (
     <BrowserRouter>
@@ -13,6 +14,7 @@ function App() {
         <Route path="/taxista" element={<Taxista />} />
         <Route path="/rastreo/:token" element={<RastreoPublico />} />
         <Route path="/admin" element={<Admin />} />
+        <Route path="/register" element={<Register />} />
       </Routes>
     </BrowserRouter>
   );
